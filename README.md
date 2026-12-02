@@ -46,7 +46,7 @@ IT Student passionate about closing the gap between everyday users and complex t
 | Configure Remote Desktop Access | Configured remote desktop access. | ✅ Complete | — |
 | Gain Remote Access to a Windows System | Learned methods that can be used to gain remote access and remote control over a Windows system. | ✅ Complete | — |
 | AI in the IT Industry: Automating and Optimizing IT Operations | Played the role of an IT project manager. | ✅ Complete | — |
-| Create a Basic Script in Windows PowerShell | Generated reports by using Windows PowerShell. | ✅ Complete | — | [Open](https://drive.google.com/file/d/1UxUqTdq0jm_ubRIwCH20QlRqfmPHcK3Z/view?usp=sharing)| — |
+| Create a Basic Script in Windows PowerShell | Generated reports by using Windows PowerShell. | ✅ Complete | — | [Open](https://drive.google.com/file/d/1UxUqTdq0jm_ubRIwCH20QlRqfmPHcK3Z/view?usp=sharing) | 
 
 
 </details>
